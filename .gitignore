@@ -10,3 +10,17 @@ node_modules/
 # Build files
 target/
 dist/
+
+# Backend secrets
+backend/.env
+backend/.env.*
+backend/web.json
+
+# Frontend secrets
+frontend/.env
+frontend/.env.*
+
+# General environment files
+.env
+.env.*
+!.env.example
