@@ -1,0 +1,52 @@
+{
+    "tharuni": [
+        {
+            "name": "DSA.png",
+            "type": "image",
+            "size": "18.25 KB",
+            "source": "SSD_IMPORT",
+            "timestamp": "2026-03-04T12:31:27.750803",
+            "trust": 50,
+            "sensitivity": "medium",
+            "is_legal": true,
+            "status": "SECURE"
+        },
+        {
+            "name": "arrow.png",
+            "type": "image",
+            "size": "1.5 KB",
+            "source": "SSD_IMPORT",
+            "timestamp": "2026-03-10T13:31:05.846622",
+            "trust": 50,
+            "sensitivity": "medium",
+            "is_legal": true,
+            "status": "SECURE"
+        }
+    ],
+    "tharunSubAccount1": [
+        {
+            "name": "bg.1.jpg",
+            "type": "image",
+            "size": "6.46 KB",
+            "source": "SSD_IMPORT",
+            "timestamp": "2026-03-10T13:19:24.405708",
+            "trust": 85,
+            "sensitivity": "medium",
+            "is_legal": true,
+            "status": "SECURE"
+        }
+    ],
+    "tharun": [
+        {
+            "name": "03_-_Ghal_Ghal_Ghal_Ghal_-_SenSongsMp3.co.mp3",
+            "type": "audio",
+            "size": "4.93 MB",
+            "source": "SSD_IMPORT",
+            "timestamp": "2026-03-12T21:20:28.099974",
+            "trust": 87,
+            "sensitivity": "medium",
+            "is_legal": true,
+            "status": "SECURE"
+        }
+    ]
+}

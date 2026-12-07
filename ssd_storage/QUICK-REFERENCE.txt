@@ -1,0 +1,1474 @@
+================================================================================
+           MFBAS - MULTI-FACTOR BIOMETRIC AUTHENTICATION SYSTEM
+                    Complete System Quick Reference Guide
+================================================================================
+Version: 3.1.3
+Last Updated: March 5, 2026
+System Type: Dual-Role Authentication Platform with ABAC Engine & AI ChatBot
+
+================================================================================
+                              TABLE OF CONTENTS
+================================================================================
+
+1. SYSTEM OVERVIEW
+2. TECHNOLOGY STACK
+3. FOLDER STRUCTURE
+4. USER ROLES & PERMISSIONS
+5. AUTHENTICATION METHODS
+6. ABAC ENGINE DETAILS
+7. API ENDPOINTS
+8. DATABASE SCHEMA
+9. SECURITY FEATURES
+10. FILE STORAGE SYSTEM
+11. ACTIVITY LOGGING
+12. SESSION MANAGEMENT
+13. LANDING PAGE FEATURES
+14. DASHBOARD COMPONENTS
+15. ADMINISTRATION FEATURES
+16. TROUBLESHOOTING GUIDE
+17. AI CHATBOT - COMPLETE GUIDE (NEW!)
+    17.1 Overview & Features
+    17.2 Multilingual Support
+    17.3 STOP/RESUME Activity Control
+    17.4 Custom Language Dropdown
+    17.5 Voice Input/Output
+    17.6 Pattern Matching & Intent Detection
+    17.7 Text-to-Speech with Fallback
+    17.8 Send Button & Enter Key Support
+    17.9 MFBAS Knowledge Base
+    17.10 Troubleshooting
+18. RECOVERY & MULTI-ACCOUNT FEATURES
+    18.1 Recovery Email System
+    18.2 Sub-Account Infrastructure
+    18.3 Authenticated Multi-Accounts
+19. CORE SYSTEM CONCEPTS & DEFINITIONS
+
+================================================================================
+                           1. SYSTEM OVERVIEW
+================================================================================
+
+MFBAS (Multi-Factor Biometric Authentication System) is an enterprise-grade
+authentication platform featuring:
+
+✓ Dual-Role Architecture (Admin/User separation)
+✓ Keystroke Dynamics Biometric Authentication
+✓ OTP Zen Authentication System
+✓ ABAC (Attribute-Based Access Control) Engine
+✓ Real-time Risk Assessment
+✓ Trust Graph Visualization
+✓ File Value Vault with SSD Storage
+✓ Activity Logging & Audit Trails
+✓ GPS-based Location Tracking
+✓ Email Notifications with Coordinates
+
+================================================================================
+                          2. TECHNOLOGY STACK
+================================================================================
+
+BACKEND:
+├── Python Flask (Web Framework)
+├── JSON-based Database (File storage)
+├── SMTP (Email Services)
+├── Google Maps API (Reverse Geocoding)
+└── UUID (Token Generation)
+
+FRONTEND:
+├── Vanilla JavaScript (No Framework)
+├── HTML5 & CSS3
+├── Chart.js (Data Visualization)
+├── Font Awesome (Icons)
+├── Google Fonts (Orbitron, Rajdhani)
+└── WebGL Shader Background
+└── Spline 3D Orb Integration
+
+STORAGE:
+├── SSD Storage (ssd_storage/)
+├── Admin Data (admin_data/)
+└── User Data (users_data/)
+
+================================================================================
+                         3. FOLDER STRUCTURE
+================================================================================
+
+secondedttion2.0/
+│
+├── backend/
+│   ├── app.py                      # Main Flask application
+│   ├── requirements.txt            # Python dependencies
+│   ├── .env                        # Environment variables
+│   │
+│   ├── admin_data/                 # Admin role data
+│   │   ├── admin_users.json
+│   │   ├── admin_profiles.json
+│   │   ├── admin_activity_logs.json
+│   │   ├── admin_login_history.json
+│   │   ├── admin_risk_logs.json
+│   │   ├── admin_sessions.json
+│   │   ├── admin_abac_policies.json
+│   │   ├── admin_files.json
+│   │   ├── admin_lockdown.json
+│   │   └── admin_user_profiles.json
+│   │
+│   ├── users_data/                 # User role data
+│   │   ├── users.json
+│   │   ├── user_profiles.json
+│   │   ├── activity_logs.json
+│   │   ├── login_history.json
+│   │   ├── risk_logs.json
+│   │   ├── sessions.json
+│   │   ├── abac_policies.json
+│   │   ├── files.json
+│   │   ├── lockdown.json
+│   │   └── user_attributes.json
+│   │
+│   └── ssd_storage/                # File storage
+│       ├── test/                   # Test files
+│       ├── avatars/                # Profile pictures
+│       └── {username}/             # User-specific folders
+│
+├── frontend/
+│   ├── index.html                  # Main HTML file
+│   ├── style.css                   # Stylesheet with animations
+│   ├── script.js                   # Frontend logic
+│   └── shader-background.js        # Shader background effect
+│
+└── ssd_storage/
+    └── QUICK-REFERENCE.txt         # This file
+
+================================================================================
+                      4. USER ROLES & PERMISSIONS
+================================================================================
+
+ADMIN ROLE:
+-----------
+✓ Access to Admin Dashboard
+✓ Manage user accounts (Create, Read, Update, Delete)
+✓ View all user activity logs
+✓ Import/Export data via ABAC Engine
+✓ Access to File Value Vault
+✓ Override ABAC decisions
+✓ Configure trust thresholds
+✓ Lock/Unlock user accounts
+✓ View risk analytics
+✓ Impersonate users for support
+
+USER ROLE:
+----------
+✓ Access to User Dashboard
+✓ View personal activity logs
+✓ Upload/download files to SSD storage
+✓ Update profile information
+✓ Change avatar/profile picture
+✓ View trust score and risk level
+✓ Request step-up authentication
+✓ Access OTP Zen authentication
+
+UID GENERATION:
+---------------
+- Admin Users: Auto-generated UUID
+- Regular Users: 10-digit numeric UID (e.g., 1234567890)
+
+================================================================================
+                     5. AUTHENTICATION METHODS
+================================================================================
+
+METHOD 1: KEYSTROKE ID
+----------------------
+Process:
+1. User enters username/email and password
+2. User types security phrase: "The quick neon fox jumps over the secure dog."
+3. System captures keystroke timing patterns
+4. Backend compares with stored biometric pattern
+5. Confidence score calculated (0-100%)
+6. Access granted if confidence ≥ 50%
+
+Features:
+- Records key press/release timestamps
+- Analyzes typing rhythm and speed
+- Stores latest 100 keystroke patterns
+- Adaptive learning (updates pattern on successful login)
+
+METHOD 2: OTP ZEN
+-----------------
+Process:
+1. User requests OTP code
+2. System sends 2-digit code to registered email
+3. User selects correct number from 3x3 grid
+4. Wrong selection triggers instant lockdown
+5. Successful entry grants access
+
+Features:
+- Time-based OTP generation
+- Email delivery with coordinates
+- Grid-based selection UI
+- Instant lockdown on failure
+- GPS location tracking
+
+LOCATION TRACKING:
+------------------
+✓ GPS coordinates captured on every login
+✓ IP geolocation fallback (desktop)
+✓ Google Reverse Geocoding API
+✓ Coordinates sent via email
+✓ Stored in login history
+
+================================================================================
+                        6. ABAC ENGINE DETAILS
+================================================================================
+
+ABAC (Attribute-Based Access Control) is a risk-based authentication engine
+that evaluates multiple attributes to make access control decisions.
+
+RISK CALCULATION FORMULA:
+-------------------------
+Risk Score = (Keystroke Risk × 0.30) + 
+             (Location Risk × 0.20) + 
+             (Device Risk × 0.20) + 
+             (Login History Risk × 0.20) + 
+             (Time Risk × 0.10)
+
+TRUST SCORE LEVELS:
+-------------------
+🟢 HIGH TRUST (75-100): Full access granted
+🟡 MEDIUM TRUST (50-74): Step-up authentication required
+🔴 LOW TRUST (20-49): Access denied
+🔒 LOCKED (0-19): Account locked, admin intervention needed
+
+ACCESS DECISIONS:
+-----------------
+1. ALLOW (🟢): Trust ≥ 75%, immediate access
+2. STEP_UP (🟡): Trust 50-74%, additional verification required
+3. DENY (🔴): Trust < 50%, access blocked
+4. LOCK (🔒): Multiple failures or suspicious activity
+
+ABAC POLICIES:
+--------------
+Policies are JSON-based rules that define:
+- Minimum trust thresholds
+- Required attributes for access
+- Step-up authentication conditions
+- Lockout triggers
+- Risk calculation weights
+
+POLICY FILES:
+-------------
+- Admin: admin_data/admin_abac_policies.json
+- User: users_data/abac_policies.json
+
+================================================================================
+                         7. API ENDPOINTS
+================================================================================
+
+AUTHENTICATION:
+---------------
+POST /api/auth/login/admin       - Admin login
+POST /api/auth/login/user        - User login
+POST /api/auth/login-failed      - Log failed attempt
+POST /api/auth/request-otp       - Request OTP code
+POST /api/auth/verify-otp        - Verify OTP code
+POST /api/auth/logout            - Logout user
+
+USER MANAGEMENT:
+----------------
+GET  /api/user/stats             - Get user statistics
+POST /api/user/update-profile    - Update profile
+POST /api/user/upload-avatar     - Upload profile picture
+DELETE /api/user/delete-account  - Delete account
+GET  /api/activity/list          - Get activity logs
+DELETE /api/activity/delete      - Delete activity log
+DELETE /api/activity/delete-all  - Delete all logs
+
+ADMIN FUNCTIONS:
+----------------
+GET  /api/admin/users/list       - List all users
+GET  /api/admin/users/stats      - Get user stats
+POST /api/admin/users/create     - Create user account
+PUT  /api/admin/users/update     - Update user
+DELETE /api/admin/users/delete   - Delete user
+GET  /api/admin/impersonate/{uid} - Impersonate user
+
+ABAC ENGINE:
+------------
+POST /api/abac/risk/calculate    - Calculate risk score
+GET  /api/abac/trust-graph       - Get trust graph data
+GET  /api/abac/policies          - Get policies
+POST /api/abac/policies/update   - Update policies
+POST /api/abac/evaluate          - Evaluate access request
+
+FILE STORAGE:
+-------------
+POST /api/file-manager/upload    - Upload file
+GET  /api/file-manager/list      - List files
+DELETE /api/file-manager/delete  - Delete file
+POST /api/ssd/import            - Import from SSD
+POST /api/ssd/export            - Export to SSD
+GET  /api/storage/list          - List storage contents
+
+SECURITY:
+---------
+GET  /api/security/status        - Get security status
+POST /api/security/reset-password - Reset password
+POST /api/security/lockdown      - Trigger lockdown
+GET  /api/security/login-history - Get login history
+
+================================================================================
+                       8. DATABASE SCHEMA
+================================================================================
+
+USERS COLLECTION (users.json):
+------------------------------
+{
+  "username": "tharuni",
+  "email": "user@example.com",
+  "password": "hashed_password",
+  "role": "user",
+  "uid": "1234567890",
+  "created_at": "2026-03-04T12:00:00",
+  "biometric_pattern": {...},
+  "avatar_url": "/api/file-view/avatars/filename.jpg",
+  "profile": {
+    "full_name": "Tharuni User",
+    "phone": "+91 1234567890",
+    "country": "India",
+    "age": 25,
+    "organization": "Tech Corp",
+    "department": "IT",
+    "city": "Kavali",
+    "profession": "Developer"
+  }
+}
+
+ACTIVITY LOGS (activity_logs.json):
+-----------------------------------
+{
+  "timestamp": "2026-03-05T01:28:52.789143",
+  "action": "User Login",
+  "details": "User tharuni logged in via OTP ZEN",
+  "user": "tharuni"
+}
+
+LOGIN HISTORY (login_history.json):
+-----------------------------------
+{
+  "tharuni": [
+    {
+      "timestamp": "2026-03-05T01:00:00",
+      "ip": "192.168.1.100",
+      "location": "Kavali, Andhra Pradesh",
+      "coordinates": {"lat": 14.9129, "lng": 79.9926},
+      "method": "OTP ZEN",
+      "confidence": 85
+    }
+  ]
+}
+
+RISK LOGS (risk_logs.json):
+---------------------------
+{
+  "timestamp": "2026-03-05T01:00:00",
+  "user": "tharuni",
+  "risk_score": 25,
+  "trust_score": 75,
+  "decision": "ALLOW",
+  "risk_components": {
+    "keystroke_risk": 20,
+    "location_risk": 30,
+    "device_risk": 10,
+    "history_risk": 15,
+    "time_risk": 5
+  }
+}
+
+SESSION TOKENS (sessions.json):
+-------------------------------
+{
+  "token_uuid": {
+    "username": "tharuni",
+    "issued_at": "2026-03-05T01:00:00",
+    "expires_at": "2026-03-05T13:00:00",
+    "ip": "192.168.1.100"
+  }
+}
+
+================================================================================
+                       9. SECURITY FEATURES
+================================================================================
+
+1. KEYSTROKE DYNAMICS
+   - Unique biometric identifier
+   - Continuous authentication
+   - Pattern adaptation
+   - Confidence scoring
+
+2. LOCATION TRACKING
+   - GPS coordinates (mobile)
+   - IP geolocation (desktop)
+   - Google Maps reverse geocoding
+   - Location-based risk assessment
+
+3. EMAIL NOTIFICATIONS
+   - Login alerts with coordinates
+   - OTP codes
+   - Security warnings
+   - Account activity summaries
+
+4. ACCOUNT LOCKDOWN
+   - Automatic on suspicious activity
+   - Manual trigger by admin
+   - Time-based expiration
+   - Admin override capability
+
+5. SESSION MANAGEMENT
+   - UUID-based tokens
+   - 12-hour expiration
+   - IP binding
+   - Secure storage
+
+6. PASSWORD SECURITY
+   - Hashed storage
+   - Minimum length: 6 characters
+   - Reset via admin only
+   - No plain-text storage
+
+7. ACTIVITY AUDIT
+   - All actions logged
+   - Timestamp tracking
+   - User attribution
+   - Admin oversight
+
+================================================================================
+                     10. FILE STORAGE SYSTEM
+================================================================================
+
+SSD STORAGE STRUCTURE:
+----------------------
+ssd_storage/
+├── avatars/              # Profile pictures
+│   └── avatar_{user}_{timestamp}.jpg
+├── test/                 # Test uploads
+├── {username}/           # User folders
+│   └── {files}
+
+FILE TYPES SUPPORTED:
+--------------------
+✓ Images: JPG, PNG, GIF, WEBP
+✓ Documents: PDF, DOC, DOCX, TXT
+✓ Data: JSON, CSV, XML
+✓ Archives: ZIP, RAR (read-only)
+
+UPLOAD LIMITS:
+--------------
+- Max file size: 10 MB
+- Max avatar size: 5 MB
+- Storage quota: Unlimited (SSD-based)
+
+FILE VAULT FEATURES:
+--------------------
+✓ Encrypted storage paths
+✓ Access control by owner
+✓ Admin override access
+✓ Version tracking
+✓ Import/Export via ABAC
+
+================================================================================
+                      11. ACTIVITY LOGGING
+================================================================================
+
+LOGGED ACTIVITIES:
+------------------
+✓ User logins (success/failure)
+✓ Profile updates
+✓ Avatar changes
+✓ File uploads/downloads
+✓ ABAC decisions
+✓ Password resets
+✓ Account modifications
+✓ Admin impersonation
+✓ Lockdown events
+
+LOG RETENTION:
+--------------
+- Maximum 1000 entries per user
+- Automatic rotation (oldest deleted)
+- Manual deletion allowed
+- Admin can view all logs
+
+LOG FORMAT:
+-----------
+{
+  "timestamp": "ISO 8601 format",
+  "action": "Action name",
+  "details": "Detailed description",
+  "user": "username"
+}
+
+================================================================================
+                     12. SESSION MANAGEMENT
+================================================================================
+
+SESSION LIFECYCLE:
+------------------
+1. User authenticates successfully
+2. Backend generates UUID token
+3. Token stored in session_tokens.json
+4. Token sent to frontend (localStorage)
+5. Frontend includes token in requests
+6. Backend validates token on each request
+7. Session expires after 12 hours
+8. Token removed on logout
+
+TOKEN FORMAT:
+-------------
+{
+  "token": "uuid-v4-format",
+  "username": "user",
+  "issued_at": "timestamp",
+  "expires_at": "timestamp + 12h",
+  "ip": "client-ip"
+}
+
+SECURITY MEASURES:
+------------------
+✓ Tokens are UUID v4 (cryptographically secure)
+✓ IP address binding (optional)
+✓ Automatic expiration
+✓ Immediate invalidation on logout
+✓ Single session per user (configurable)
+
+================================================================================
+                     13. LANDING PAGE FEATURES
+================================================================================
+
+VISUAL ELEMENTS:
+----------------
+✓ Animated gradient background (Violet/Blue/Purple)
+✓ 5 concentric historical rings with pulse/rotation
+✓ 8 floating particles with glow effects
+✓ 3 sweeping light beams
+✓ Shield logo with glow animation
+✓ Staggered title reveal animation
+✓ Typing text effect for subtitle
+✓ Floating geometric shapes (5 animated forms)
+
+GET STARTED BUTTON:
+-------------------
+✓ Swipe arrow animation (>>> effect)
+✓ Wave pulse effect
+✓ Particle burst on hover
+✓ Glow effects
+✓ Smooth scale/translate transition
+
+ANIMATIONS:
+-----------
+- Gradient shift (15s loop)
+- Ring pulse & rotation
+- Particle float
+- Light beam sweep
+- Title gradient flow
+- Shape rotation & translation
+- Button wave pulse
+- Arrow swipe sequence
+
+COLOR PALETTE:
+--------------
+Primary: #667eea (Violet)
+Secondary: #764ba2 (Purple)
+Accent: #a855f7 (Light Purple)
+Highlight: #4299e1 (Light Blue)
+Text: #ffffff (White)
+
+================================================================================
+                    14. DASHBOARD COMPONENTS
+================================================================================
+
+OVERVIEW TAB:
+-------------
+✓ Total Logins counter
+✓ Last Active timestamp
+✓ Security Level indicator
+✓ Member Since date
+✓ Recent Activity feed (last 5)
+✓ Trust Graph visualization
+✓ Risk score gauge
+
+ACCOUNT TAB:
+------------
+✓ Profile information display
+✓ Edit profile capability
+✓ Avatar upload
+✓ Activity logs (all entries)
+✓ Login history
+✓ Delete account option
+✓ Security settings
+
+FILE VAULT TAB:
+---------------
+✓ File grid display
+✓ Upload functionality
+✓ Download capability
+✓ Delete files
+✓ SSD Import/Export
+✓ File metadata display
+
+ABAC ENGINE TAB:
+----------------
+✓ Trust score gauge
+✓ Risk breakdown chart
+✓ Active policies list
+✓ Policy editor (admin)
+✓ Real-time updates
+✓ Historical trends
+
+NOTIFICATIONS TAB:
+------------------
+✓ System alerts
+✓ Security notifications
+✓ Account updates
+✓ Policy changes
+
+ACCESS LOGS TAB:
+----------------
+✓ Detailed login history
+✓ IP addresses
+✓ Locations with maps
+✓ Device fingerprints
+✓ Confidence scores
+
+SETTINGS TAB:
+-------------
+✓ Theme customization (color picker)
+✓ Sound effects toggle
+✓ Volume control
+✓ Notification preferences
+
+================================================================================
+                   15. ADMINISTRATION FEATURES
+================================================================================
+
+USER MANAGEMENT:
+----------------
+✓ Create user accounts
+✓ Edit user details
+✓ Delete users
+✓ View user list with search
+✓ Filter by UID
+✓ Bulk operations
+✓ Impersonate users
+
+ADMIN DASHBOARD:
+----------------
+✓ System-wide statistics
+✓ User activity overview
+✓ Risk analytics
+✓ ABAC policy management
+✓ Trust threshold configuration
+✓ Lockdown controls
+
+IMPERSERSONATION:
+-----------------
+✓ Admin can temporarily become any user
+✓ All user actions logged under admin context
+✓ Visual indicator during impersonation
+✓ One-click return to admin mode
+
+POLICY EDITOR:
+--------------
+✓ Real-time policy updates
+✓ Trust threshold adjustment
+✓ Risk weight configuration
+✓ Step-up conditions
+✓ Lockout triggers
+
+================================================================================
+                    16. TROUBLESHOOTING GUIDE
+================================================================================
+
+COMMON ISSUES & SOLUTIONS:
+
+ISSUE: Landing page not showing
+SOLUTION: Check browser cache, hard refresh (Ctrl+F5), verify CSS loaded
+
+ISSUE: Login goes to landing page instead of dashboard
+SOLUTION: Ensure app-entered class is set, check session restoration logic
+
+ISSUE: Activity logs empty for user
+SOLUTION: Verify ACTIVITY_LOGS_FILE points to users_data/, restart backend
+
+ISSUE: "Failed to load account" in admin user list
+SOLUTION: Check API response includes email and profile fields
+
+ISSUE: Server won't start - JSON error
+SOLUTION: Check risk_logs.json format, ensure UTF-8 encoding
+
+ISSUE: Location shows incorrect coordinates
+SOLUTION: Desktop uses IP geolocation (approximate), mobile uses GPS (accurate)
+
+ISSUE: Email not received
+SOLUTION: Check SMTP configuration, verify email address, check spam folder
+
+ISSUE: Keystroke authentication fails repeatedly
+SOLUTION: Re-enroll biometric pattern, ensure consistent typing speed
+
+ISSUE: File upload blocked
+SOLUTION: Check trust score (may need step-up authentication)
+
+ISSUE: ABAC Engine not loading
+SOLUTION: Verify abac_policies.json exists, check API endpoint
+
+DEBUG MODE:
+-----------
+Enable detailed logging:
+- Frontend: Open browser console (F12)
+- Backend: Check server.log and error.log files
+- Network: Monitor API calls in Network tab
+
+CONTACT & SUPPORT:
+------------------
+For technical support or issues, contact the system administrator.
+
+================================================================================
+                  17. AI CHATBOT - COMPLETE GUIDE
+================================================================================
+
+Version: 3.1.3
+Location: frontend/chatbot.js
+Status: Production Ready
+
+The MFBAS ChatBot is an intelligent, multilingual virtual assistant integrated
+directly into the authentication system. It provides real-time help, answers
+questions about MFBAS features, and supports voice interaction.
+
+================================================================================
+17.1 OVERVIEW & FEATURES
+================================================================================
+
+KEY CAPABILITIES:
+-----------------
+✓ Multilingual Support (4 Languages: English, Telugu, Hindi, Tamil)
+✓ Text-to-Speech (TTS) with Natural Voices
+✓ Speech Recognition (Voice Input)
+✓ STOP/RESUME Universal Activity Control
+✓ Custom Language Dropdown with Hover Effects
+✓ Pattern Matching & Intent Detection
+✓ Send Button & Enter Key Support
+✓ Comprehensive MFBAS Knowledge Base
+✓ Real-time Language Switching
+✓ Visual Feedback & Animations
+
+UI COMPONENTS:
+--------------
+┌─────────────────────────────────────────┐
+│ 🤖 MFBAS Assistant               [X]    │
+│ ┌─────────────────────────────────────┐ │
+│ │ 🇺🇸 English ▼                       │ │ ← Language Selector
+│ │ [🎤] [⏸️] [🗑️]                     │ │ ← Controls
+│ ├─────────────────────────────────────┤ │
+│ │ 💬 How can I help you today?        │ │ ← Bot Message
+│ │ ✅ You can ask about login,         │ │
+│ │    registration, dashboard...       │ │
+│ ├─────────────────────────────────────┤ │
+│ │ [Type your message...]      [➤]     │ │ ← Input + Send Button
+│ └─────────────────────────────────────┘ │
+└─────────────────────────────────────────┘
+
+CONTROLS (Left to Right):
+- 🎤 Voice Input: Click to speak
+- ⏸️ STOP/RESUME: Pause/Resume all activities
+- 🗑️ Clear: Delete chat history
+
+================================================================================
+17.2 MULTILINGUAL SUPPORT
+================================================================================
+
+SUPPORTED LANGUAGES:
+--------------------
+1. English (en) - Default
+   - Display: "English"
+   - Flag: 🇺🇸
+   
+2. Telugu (te)
+   - Display: "తెలుగు"
+   - Flag: 🇮🇳
+   
+3. Hindi (hi)
+   - Display: "हिन्दी"
+   - Flag: 🇮🇳
+   
+4. Tamil (ta)
+   - Display: "தமிழ்"
+   - Flag: 🇮🇳
+
+LANGUAGE SWITCHING:
+-------------------
+1. Click language dropdown button
+2. Select desired language from list
+3. ChatBot immediately switches:
+   - Interface text
+   - Speech synthesis language
+   - Response language
+   - Voice recognition language
+
+VISUAL FEATURES:
+----------------
+✓ Custom dropdown with smooth animations
+✓ Hover effects (slide right + glow)
+✓ Selected state with shimmer animation
+✓ High z-index (9999) ensures visibility
+✓ Overflow: visible prevents clipping
+✓ All 4 languages clearly visible
+
+CSS PROPERTIES:
+---------------
+.lang-button {
+    min-width: 110px;
+    font-size: 14px;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    z-index: 1001;
+}
+
+.lang-options {
+    z-index: 9999; /* Above all elements */
+    overflow: visible;
+    min-width: 150px;
+}
+
+.lang-option:hover {
+    transform: translateX(5px);
+    box-shadow: inset 0 0 15px rgba(255,255,255,0.3);
+}
+
+.lang-option.selected::before {
+    animation: shimmer 2s infinite; /* Light sweep effect */
+}
+
+================================================================================
+17.3 STOP/RESUME ACTIVITY CONTROL
+================================================================================
+
+FEATURE DESCRIPTION:
+--------------------
+The STOP/RESUME button provides universal control over all ChatBot activities:
+- Stops speech recognition (microphone)
+- Stops text-to-speech (speaker)
+- Pauses message processing
+
+BUTTON STATES:
+--------------
+┌──────────┐  RUNNING STATE (Default)
+│  ⏸️      │  Color: Amber/Yellow
+│  PAUSE   │  Action: Click to STOP
+└──────────┘
+
+┌──────────┐  PAUSED STATE
+│  ▶️      │  Color: Green (pulsing)
+│  RESUME  │  Action: Click to RESUME
+└──────────┘
+
+STOP SEQUENCE:
+--------------
+User clicks ⏸️ →
+1. Set isPaused = true
+2. Stop speech recognition
+3. Cancel current speech (speechSynthesis.cancel())
+4. Block message processing
+5. Button turns green with ▶️ icon
+6. Show message: "All activities PAUSED"
+
+RESUME SEQUENCE:
+----------------
+User clicks ▶️ →
+1. Set isPaused = false
+2. Reset all paused states
+3. Resume speech recognition (if was active)
+4. Button turns amber with ⏸️ icon
+5. Show message: "All activities RESUMED!"
+6. Tip appears: "Re-ask your question or click quick action"
+
+ERROR HANDLING:
+---------------
+When speech is cancelled during STOP:
+- Error handler checks pause state
+- Prevents automatic restart
+- Logs: "Speech interrupted but system paused - not restarting"
+
+CODE LOCATION:
+--------------
+File: frontend/chatbot.js
+Lines: 1420-1496 (Core functions)
+
+================================================================================
+17.4 CUSTOM LANGUAGE DROPDOWN
+================================================================================
+
+WHY CUSTOM DROPDOWN?
+--------------------
+Native <select> element limitations:
+- No hover effects on options
+- Limited styling options
+- Inconsistent across browsers
+- Can't add custom animations
+
+CUSTOM SOLUTION:
+----------------
+HTML Structure:
+<div class="lang-dropdown">
+    <button id="lang-button">
+        <span id="lang-display">English</span>
+        <i class="fas fa-chevron-down"></i>
+    </button>
+    <div id="lang-options">
+        <div class="lang-option" data-lang="en">
+            <span class="lang-flag">🇺🇸</span>
+            <span class="lang-name">English</span>
+        </div>
+        <!-- More options -->
+    </div>
+</div>
+
+INTERACTION FLOW:
+-----------------
+1. Click button → Dropdown opens (scale + fade animation)
+2. Arrow rotates 180° (points up)
+3. Hover option → Slides right + glows
+4. Click option → Selects + closes dropdown
+5. Display updates to show selected language
+6. Outside click → Auto-closes dropdown
+
+ANIMATIONS:
+-----------
+- Dropdown open: scale(0.95) → scale(1)
+- Hover: translateX(5px)
+- Selected: Continuous shimmer effect
+- Arrow: rotate(0deg) → rotate(180deg)
+
+ACCESSIBILITY:
+--------------
+✓ Keyboard navigable
+✓ High contrast (white text on purple gradient)
+✓ Large click targets (padding: 12px 16px)
+✓ Clear visual feedback
+✓ Screen reader friendly
+
+================================================================================
+17.5 VOICE INPUT/OUTPUT
+================================================================================
+
+VOICE INPUT (Speech Recognition):
+----------------------------------
+Activation:
+1. Click microphone button (🎤)
+2. Button pulses with red background
+3. Message appears: "Listening... Speak now"
+4. Speak your question
+5. System converts speech to text
+6. Processes as if typed
+
+Supported Languages:
+- English (en-US)
+- Hindi (hi-IN)
+- Telugu (te-IN)
+- Tamil (ta-IN)
+
+Error Handling:
+- No speech detected → Shows error message
+- Microphone not allowed → Permission request
+- Language not supported → Suggests fallback
+
+VOICE OUTPUT (Text-to-Speech):
+------------------------------
+Process:
+1. Bot generates response
+2. Text sent to speechSynthesis API
+3. Best voice selected for language
+4. Audio played through speakers
+
+VOICE SELECTION PRIORITY:
+-------------------------
+For Hindi:
+1. Microsoft Hindi Natural (best)
+2. Any Hindi voice
+3. Indian English (fallback)
+
+For Telugu:
+1. Microsoft Telugu Natural (best)
+2. Any Telugu voice
+3. Indian English (fallback)
+
+For Tamil:
+1. Microsoft Tamil Natural (best)
+2. Any Tamil voice
+3. Indian English (fallback)
+
+FALLBACK SYSTEM:
+----------------
+Tier 1: Native language voice
+Tier 2: Indian English (en-IN) - Better pronunciation
+Tier 3: Standard English (en-US/en-GB)
+Tier 4: First available voice
+
+ERROR RECOVERY:
+---------------
+If synthesis fails:
+- Try next voice in priority
+- Log error for debugging
+- Continue with best available
+
+================================================================================
+17.6 PATTERN MATCHING & INTENT DETECTION
+================================================================================
+
+HOW IT WORKS:
+-------------
+1. User input converted to lowercase
+2. Multiple pattern matching layers:
+   - Layer 1: Exact phrases
+   - Layer 2: Keyword combinations
+   - Layer 3: Word boundary regex
+3. Intent identified
+4. Appropriate response retrieved
+5. Response displayed and spoken
+
+PATTERN EXAMPLES:
+-----------------
+
+Registration Intent:
+Keywords: 'registr', 'sign up', 'create account', 'new account', 'register'
+Pattern: (registr|sign up|create account|new account|register)
+Response: Registration process explanation
+
+Login Intent:
+Keywords: 'login', 'signin', 'log in', 'access'
+Pattern: (login|signin|log in|access)
+Response: Login methods explanation
+
+MFBAS Query:
+Keywords: 'mfbas', 'what is', 'explain', 'tell me about'
+Patterns:
+- "what is mfbas"
+- "what are mfbas"
+- "tell me mfbas"
+- "explain mfbas"
+- "how does mfbas work"
+- (mfbas keyword) + (question word)
+Response: Comprehensive MFBAS explanation (~300 words)
+
+MULTI-LAYER MATCHING:
+---------------------
+Layer 1 - Exact Phrases:
+if (lowerMsg.includes('what is mfbas'))
+
+Layer 2 - Keyword Combinations:\nif (mfbasKeywords.some(k => lowerMsg.includes(k)) && 
+    questionKeywords.some(q => lowerMsg.includes(q)))
+
+Layer 3 - Word Boundary Regex:\nif (lowerMsg.includes('mfbas') && 
+    (lowerMsg.match(/\bwhat\b/) || lowerMsg.match(/\btell\b/)))
+
+CRITICAL FIX:
+-------------
+Each pattern match MUST have immediate return:
+if (matches pattern) {
+    response = knowledgeBase[key];
+    this.addMessage(response, 'bot');
+    this.speak(response);
+    return; // ← CRITICAL: Prevents fallthrough!
+}
+
+Without return, execution falls through to default response!
+
+================================================================================
+17.7 TEXT-TO-SPEECH WITH FALLBACK
+================================================================================
+
+SPEAK() FUNCTION FLOW:
+----------------------
+1. Check if paused → If yes, abort
+2. Get language code (e.g., 'hi-IN', 'te-IN')
+3. Load available voices
+4. Find best voice using priority algorithm
+5. Create SpeechSynthesisUtterance
+6. Set properties:
+   - voice: Selected voice
+   - lang: Language code
+   - rate: 0.9 (slightly slower for clarity)
+7. Add error handlers
+8. Speak
+
+VOICE LOADING:
+--------------
+loadVoices() {
+    const voices = speechSynthesis.getVoices();
+    console.log('Loaded', voices.length, 'voices');
+    
+    // Log all voices for debugging
+    voices.forEach((voice, i) => {
+        console.log(`Voice ${i}: ${voice.name} - ${voice.lang}`);
+    });
+}
+
+// Reload when voices change
+speechSynthesis.onvoiceschanged = () => {
+    this.loadVoices();
+};
+
+ERROR HANDLING:
+---------------
+utterance.onerror = (event) => {
+    if (this.isPaused) {
+        return; // Don't retry if paused
+    }
+    
+    if (event.error === 'synthesis-failed') {
+        // Try fallback sequence
+        tryFallbackVoice();
+    }
+    else if (event.error === 'interrupted') {
+        // Only restart if not paused
+        if (!this.isPaused) {
+            setTimeout(() => {
+                speechSynthesis.speak(utterance);
+            }, 300);
+        }
+    }
+};
+
+PERFORMANCE OPTIMIZATION:
+-------------------------
+- Voice selection happens BEFORE speak()
+- Voices cached after first load
+- Async loading with onvoiceschanged
+- Minimal delay (<100ms)
+
+================================================================================
+17.8 SEND BUTTON & ENTER KEY SUPPORT
+================================================================================
+
+DUAL SEND METHODS:
+------------------
+
+METHOD 1: Send Button (➤)
+- Located on right side of input
+- Icon: Font Awesome arrow
+- Animation: Scale + glow on hover
+- Click: Sends message instantly
+
+METHOD 2: Enter Key
+- Press Enter while typing
+- Global Enter blocker has exception for chatbot
+- Same behavior as button click
+
+ENTER KEY HANDLING:
+-------------------
+Global blocker in script.js:
+window.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+        // EXCEPTION: Allow Enter for chatbot
+        if (activeEl && activeEl.id === 'chat-input') {
+            console.log("[INPUT] Enter allowed for chatbot");
+            return; // Don't block
+        }
+        
+        // Block Enter on other inputs
+        e.preventDefault();
+        e.stopPropagation();
+    }
+});
+
+SEND PROCESSING:
+----------------
+1. Get input value
+2. Validate (not empty)
+3. Add to chat as user message
+4. Clear input field
+5. Process message (pattern matching)
+6. Generate bot response
+7. Display and speak response
+
+VISUAL FEEDBACK:
+----------------
+Input field hint:
+- Placeholder: "Type your message..."
+- Hover hint: "Press Enter ↵"
+- Smooth transitions
+- Clear focus states
+
+================================================================================
+17.9 MFBAS KNOWLEDGE BASE
+================================================================================
+
+COMPREHENSIVE COVERAGE:
+-----------------------
+The ChatBot knows about ALL MFBAS features:
+
+1. REGISTRATION
+   - Step-by-step process
+   - Required information
+   - Biometric enrollment
+   - OTP verification
+
+2. LOGIN METHODS
+   - Keystroke Dynamics ID
+   - OTP ZEN Authentication
+   - Security phrase typing
+   - Confidence scoring
+
+3. DASHBOARD FEATURES
+   - Overview tab
+   - Account management
+   - File Vault
+   - ABAC Engine
+   - Trust Graph
+   - Activity Logs
+
+4. ABAC ENGINE
+   - Risk calculation
+   - Trust scores
+   - Access decisions
+   - Policy management
+
+5. SECURITY FEATURES
+   - GPS tracking
+   - Email notifications
+   - Account lockdown
+   - Session management
+
+6. ADMIN FUNCTIONS
+   - User management
+   - Impersonation
+   - Policy editor
+   - Analytics
+
+KNOWLEDGE FORMAT:
+-----------------
+Each topic has:
+- ~300 words of detailed explanation
+- 4 language translations
+- Clear structure (step-by-step)
+- Technical accuracy
+- User-friendly language
+
+EXAMPLE - MFBAS Explanation:
+"MFBAS (Multi-Factor Biometric Authentication System) is an advanced security
+platform that combines multiple authentication methods to protect user accounts.
+It uses Keystroke Dynamics (typing pattern analysis), GPS location tracking,
+device fingerprinting, and OTP verification..."
+
+TRANSLATIONS:
+-------------
+All knowledge base entries available in:
+- English (en): Full technical detail
+- Hindi (hi): Devanagari script, natural phrasing
+- Telugu (te): Telugu script, clear explanations
+- Tamil (ta): Tamil script, accurate translations
+
+================================================================================
+17.10 TROUBLESHOOTING
+================================================================================
+
+COMMON ISSUES:
+
+ISSUE: Language dropdown not opening
+CHECK: Browser console for errors
+SOLUTION: Refresh page (Ctrl+Shift+R)
+LOGS TO CHECK:
+- "[CHATBOT] ✓ Found language dropdown elements"
+- "[CHATBOT] Options count: 4"
+
+ISSUE: Can't see languages when dropdown opens
+CHECK: Console shows "visibility: visible, opacity: 1"
+SOLUTION: Header overflow set to visible, z-index 9999
+FIX APPLIED: v3.1.3
+
+ISSUE: Voice not working
+CHECK: Microphone permissions granted
+SOLUTION: Allow microphone access in browser settings
+LOGS TO CHECK:
+- "[CHATBOT] ✓ Speech recognition initialized"
+- "[CHATBOT] Listening... Speak now"
+
+ISSUE: Hindi/Telugu/Tamil speech fails
+CHECK: Console for "synthesis-failed" error
+SOLUTION: System automatically tries fallback voices
+FALLBACK ORDER: Native → Indian English → Standard English
+
+ISSUE: ChatBot doesn't recognize question
+CHECK: Console for pattern matching logs
+SOLUTION: Rephrase question using keywords
+LOGS TO CHECK:
+- "[CHATBOT] Processing message: ..."
+- "[CHATBOT] Checking intent patterns..."
+- "[CHATBOT] Matched: Registration"
+
+ISSUE: STOP button doesn't stop speech
+CHECK: Console for pause state
+SOLUTION: Fixed in v3.0.1 - Error handler checks pause state
+BEFORE: Speech would restart automatically
+AFTER: Respects pause state, doesn't restart
+
+ISSUE: Enter key doesn't send message
+CHECK: script.js line 524-528
+SOLUTION: Chatbot exception added to global Enter blocker
+CONFIRM: Console shows "[INPUT] Enter allowed for chatbot"
+
+DEBUG MODE:
+-----------
+Enable verbose logging:
+1. Open browser console (F12)
+2. Look for [CHATBOT] prefixed messages
+3. Check initialization sequence
+4. Monitor pattern matching
+5. Verify voice selection
+
+KEY LOGS TO WATCH:
+------------------
+Initialization:
+[CHATBOT] v3.1.3 Ready - Fixed Header Overflow & Z-Index Issues
+[CHATBOT] ✓ Custom language dropdown initialized
+[CHATBOT] ✓ Speech recognition initialized
+
+Language Selection:
+[CHATBOT] Language selected: te
+[CHATBOT] Display name: తెలుగు
+[CHATBOT] Language changed to: te
+
+Voice Input:
+[CHATBOT] 🎤 Voice recognition started
+[CHATBOT] Listening... Speak now
+[CHATBOT] Speech recognized: How do I login?
+
+Pattern Matching:
+[CHATBOT] Processing message: How do I login?
+[CHATBOT] Lowercase message: how do i login?
+[CHATBOT] Checking intent patterns...
+[CHATBOT] Matched: Login
+
+Speech Output:
+[CHATBOT] Speaking in language: en Code: en-US
+[CHATBOT] ✓ Selected voice: Microsoft David ( en-US )
+[CHATBOT] 🔊 Started speaking
+[CHATBOT] ✓ Finished speaking
+
+VERSION HISTORY:
+----------------
+v3.1.3 - Fixed header overflow & z-index (dropdown visibility)
+v3.1.2 - Enhanced debugging enabled
+v3.1.1 - Fixed hover/selection CSS bugs
+v3.1.0 - Custom dropdown implementation
+v3.0.3 - Enhanced language selector visibility
+v3.0.2 - Added user guidance after resume
+v3.0.1 - Fixed STOP auto-restart bug
+v3.0.0 - Initial STOP/RESUME feature
+v2.2.0 - Fixed 4 critical issues
+v2.1.0 - Added comprehensive debugging
+v2.0.2 - Improved pattern matching
+v2.0.1 - Fixed MFBAS recognition
+v2.0.0 - Professional upgrade launch
+
+FILE LOCATION:
+--------------
+Frontend: frontend/chatbot.js (1900+ lines)
+Styles: Embedded in chatbot.js (CSS)
+HTML: Embedded in chatbot.js (Template)
+Documentation: ssd_storage/QUICK-REFERENCE.txt (This file)
+
+================================================================================
+                           END OF DOCUMENTATION
+================================================================================
+
+Generated: March 5, 2026
+System: MFBAS v3.1.3
+Type: Multi-Factor Biometric Authentication System with ABAC Engine & AI ChatBot
+
+INCLUDED FEATURES:
+✓ Dual-Role Authentication (Admin/User)
+✓ Keystroke Dynamics Biometric Authentication
+✓ OTP Zen Authentication System
+✓ ABAC (Attribute-Based Access Control) Engine
+✓ AI-Powered Multilingual ChatBot
+✓ STOP/RESUME Activity Control
+✓ Voice Input/Output (4 Languages)
+✓ Custom Language Dropdown with Animations
+✓ Comprehensive Pattern Matching
+✓ Text-to-Speech with Multi-Tier Fallback
+✓ Send Button & Enter Key Support
+✓ Complete MFBAS Knowledge Base
+
+This document contains proprietary information. Do not distribute without authorization.
+
+================================================================================
+
+================================================================================
+                           END OF DOCUMENTATION
+================================================================================
+
+Generated: March 5, 2026
+System: MFBAS v3.1.x
+Type: Multi-Factor Biometric Authentication System with ABAC Engine
+
+================================================================================
+                    18. RECOVERY & MULTI-ACCOUNT FEATURES
+================================================================================
+
+18.1 RECOVERY EMAIL SYSTEM
+--------------------------
+The Recovery Email feature provides a high-availability backup login method:
+- Backup Account Access: If the primary Gmail/Google services are blocked, forgotten, or 
+  malfunctioning, the Recovery Email allows alternate access to the Dashboard.
+- Secondary Login Identity: Users can add a secondary email address in their account. 
+  Once verified, both primary and recovery emails work seamlessly as login identifiers.
+- Universal Availability: Implemented for both ADMIN and USER main accounts.
+- Dashboard Redirection: Login via recovery email routes the user directly to their 
+  original Dashboard without state loss.
+- Automatic Sync: All profile updates and session data sync across both login identities.
+
+18.2 SUB-ACCOUNT INFRASTRUCTURE (NO-AUTH ACCESS)
+------------------------------------------------
+Sub-accounts allow for hierarchical account management without redundant authentication:
+- Simplified Creation: Main accounts can create nested sub-accounts (Admin or User).
+- No-Auth Transition: Unlike main accounts, sub-accounts bypass recurring biometric 
+  (Keystroke ID) and OTP Zen authentication for rapid switching.
+- Switching Logic: Main accounts view a list of their sub-accounts; clicking one grants 
+  immediate access to that sub-dashboard.
+- Return to Main: A "Back to Main" feature allows instant return from a sub-account 
+  to the primary account context.
+- Separation of Data: Sub-accounts maintain separate activity logs, notifications, 
+  and access logs from the main account.
+
+18.3 AUTHENTICATED MULTI-ACCOUNTS
+-------------------------------
+- Authenticated Multi-Accounts: Both Admin and Users can create and manage multiple 
+  independent accounts that still require original authentication (Password + Biometrics).
+- Role Independence: Different accounts can hold different roles across the system.
+
+================================================================================
+                    19. CORE SYSTEM CONCEPTS & DEFINITIONS
+================================================================================
+
+*) CONFIDENCE SCORE:
+   The percentage match (0-100%) between the user's current typing rhythm and their 
+   locked biometric pattern. A score above 50% is required for standard access.
+
+*) THRESHOLD RHYTHM SCORE:
+   The baseline "Gold Standard" rhythm pattern established during registration/enrollment. 
+   It serves as the static reference point for all future Keystroke ID comparisons.
+
+*) RISK SCORE:
+   A dynamic value calculated in real-time based on 5 factors (Keystroke, Location, 
+   Device, History, and Time). Higher scores trigger Step-Up or Lockdown responses.
+
+*) TRUST SCORE:
+   The inverse of risk, representing the system's certainty of the user's identity. 
+   High trust (75-100) grants "Seamless" access; lower trust triggers ABAC restrictions.
+
+*) ACCESS DESTINATIONS:
+   Specific system modules or data vaults (like the File Value Vault or Admin Panel) 
+   that are protected by ABAC gates. Each destination has unique entry requirements.
+
+*) ABAC POLICIES (Attribute-Based Access Control):
+   The set of logic rules that determine access by evaluating "Who" (User), "What" 
+   (Resource), "Where" (Environment), and "Risk Level" before every system interaction.
+
+This document contains proprietary information. Do not distribute without authorization.
+
+================================================================================
+

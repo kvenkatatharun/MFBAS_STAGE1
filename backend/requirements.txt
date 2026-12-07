@@ -1,0 +1,10 @@
+flask
+flask-cors
+google-auth
+google-auth-oauthlib
+google-api-python-client
+pillow
+numpy
+opencv-python-headless
+python-dotenv
+pandas

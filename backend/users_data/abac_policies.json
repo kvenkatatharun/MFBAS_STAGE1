@@ -1,0 +1,77 @@
+[
+    {
+        "id": "policy_1",
+        "name": "High Trust SSD Access",
+        "description": "Allow SSD import only if trust score is above 75 and risk is low.",
+        "conditions": {
+            "min_trust_score": 75,
+            "max_risk_score": 30,
+            "allowed_networks": [
+                "trusted",
+                "private"
+            ]
+        },
+        "action": "import",
+        "decision": "allow"
+    },
+    {
+        "id": "policy_2",
+        "name": "Medium Trust Step-Up",
+        "description": "Require step-up authentication for medium trust users.",
+        "conditions": {
+            "min_trust_score": 50,
+            "max_trust_score": 74,
+            "max_risk_score": 60
+        },
+        "action": "import",
+        "decision": "step_up"
+    },
+    {
+        "id": "policy_3",
+        "name": "Secure Export Restriction",
+        "description": "Block export of high sensitivity files if risk score is above 40.",
+        "conditions": {
+            "max_risk_score": 40,
+            "resource_sensitivity": [
+                "low",
+                "medium"
+            ]
+        },
+        "action": "export",
+        "decision": "allow"
+    },
+    {
+        "id": "policy_4",
+        "name": "Cyber Cafe Protection",
+        "description": "Deny sensitive exports from public networks.",
+        "conditions": {
+            "network_type": "public",
+            "resource_sensitivity": [
+                "high"
+            ]
+        },
+        "action": "export",
+        "decision": "deny"
+    },
+    {
+        "id": "policy_5",
+        "name": "Admin Master Access",
+        "description": "Admins have full access with monitoring.",
+        "conditions": {
+            "role": "admin"
+        },
+        "action": "*",
+        "decision": "allow"
+    },
+    {
+        "id": "policy_6",
+        "name": "High Risk Lockdown",
+        "description": "Lock account for high risk activities.",
+        "conditions": {
+            "max_risk_score": 80,
+            "failed_attempts": 3
+        },
+        "action": "*",
+        "decision": "lock"
+    }
+]

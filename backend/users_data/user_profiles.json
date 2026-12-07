@@ -1,0 +1,28 @@
+{
+    "tharuni": {
+        "full_name": "tharuni",
+        "age": 19,
+        "profession": "Student",
+        "phone_number": "9110588509",
+        "country": "India",
+        "city": "kavali",
+        "organization": "vemu insistute of techology",
+        "department": "CSE-AI&ML",
+        "backup_email": "kvenkatatharun82@gmail.com",
+        "updated_at": "2026-03-04T13:09:20.173358",
+        "role": "user"
+    },
+    "tharun": {
+        "full_name": "k venkata tharun",
+        "age": 20,
+        "profession": "Student",
+        "phone_number": "+918309731231",
+        "country": "India",
+        "city": "kavali",
+        "organization": "vemu insistute of techology",
+        "department": "CSE-AI&ML",
+        "backup_email": "kvenkatatharun555@gmail.com",
+        "updated_at": "2026-03-04T18:25:22.708835",
+        "role": "user"
+    }
+}

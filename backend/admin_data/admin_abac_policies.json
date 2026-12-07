@@ -1,0 +1,26 @@
+[
+    {
+        "action": "import",
+        "condition": "user.trust_score >= 60 and env.network == 'trusted'",
+        "description": "Allow SSD import only if trust score is above 60.",
+        "effect": "allow",
+        "id": "policy_1",
+        "name": "High Trust SSD Access"
+    },
+    {
+        "action": "export",
+        "condition": "user.risk_score <= 40 and resource.sensitivity != 'high'",
+        "description": "Block export of high sensitivity files if risk score is above 40.",
+        "effect": "allow",
+        "id": "policy_2",
+        "name": "Secure Export Restriction"
+    },
+    {
+        "action": "*",
+        "condition": "user.role == 'admin'",
+        "description": "Admins have full access regardless of location.",
+        "effect": "allow",
+        "id": "policy_3",
+        "name": "Admin Master Access"
+    }
+]

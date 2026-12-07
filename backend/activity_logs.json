@@ -1,0 +1,86 @@
+[
+    {
+        "timestamp": "2026-03-05T01:28:52.789143",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-05T01:00:13.705613",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-05T01:00:13.612289",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 75",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-05T00:58:40.464945",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T22:34:28.394780",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T22:34:28.357416",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 85",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T22:19:29.562191",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T22:19:29.519910",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 41",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T21:53:11.956099",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T21:53:11.911783",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 46",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T18:38:00.727720",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T18:38:00.550144",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 97",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T18:25:22.732362",
+        "action": "Profile Updated",
+        "details": "User tharun updated their profile",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-04T17:54:53.077524",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    }
+]

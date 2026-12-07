@@ -1,0 +1,512 @@
+[
+    {
+        "timestamp": "2026-12-06T10:20:17.352446",
+        "action": "User Deleted",
+        "details": "Admin tharun deleted user with UID 1234567890",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-14T16:16:34.024933",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-14T16:16:28.034245",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 62",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-14T15:32:49.682405",
+        "action": "File Removed",
+        "details": "User tharun removed 'cybernexus.png' from vault",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-14T15:32:19.662197",
+        "action": "SSD Import (ALLOW)",
+        "details": "User tharun imported 1 files. Trust: 92%",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-14T15:31:01.147068",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-14T15:31:00.972503",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 76",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-13T10:53:27.636276",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-13T10:53:27.511112",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 13",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-08T13:07:28.378524",
+        "action": "SYSTEM UNLOCKED",
+        "details": "User tharun confirmed identity via Email",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-08T13:06:39.021370",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 96, Correct was 26",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-08T13:06:38.879871",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 96",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-08T12:36:54.807225",
+        "action": "SYSTEM UNLOCKED",
+        "details": "User tharun confirmed identity via Email",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-08T12:36:14.630516",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 38, Correct was 27",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-08T12:36:14.493269",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 38",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-07T19:57:35.332282",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-07T19:48:22.161171",
+        "action": "SYSTEM LOCKDOWN",
+        "details": "Initiated by user tharun (Denied Activity)",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-07T19:47:00.597541",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 99, Correct was 27",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-08-07T19:47:00.310949",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 99",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-06-30T16:42:26.933692",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-06-30T16:42:26.888071",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 34",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-06-30T16:41:07.708334",
+        "action": "SYSTEM UNLOCKED",
+        "details": "User tharun confirmed identity via Email",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-06-30T16:39:47.975251",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 29, Correct was 67",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-06-30T16:39:47.925385",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 29",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-06-21T19:58:10.478274",
+        "action": "SYSTEM UNLOCKED",
+        "details": "User tharun confirmed identity via Email",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-06-21T19:57:22.967445",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 65, Correct was 58",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-06-21T19:57:22.882315",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 65",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T15:19:37.643395",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T15:14:02.124725",
+        "action": "Secure Export (Download)",
+        "details": "Object 'Ayyo_Paapam-SenSongsMp3.Com.mp3' downloaded by user 'tharun'",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T15:12:59.871195",
+        "action": "SSD Import (ALLOW)",
+        "details": "User tharun imported 1 files. Trust: 89%",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T14:59:46.891576",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T14:59:46.836501",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 94",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T14:55:22.784644",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 46, Correct was 90",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T14:55:22.723037",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 46",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T10:33:59.866235",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T10:28:41.161426",
+        "action": "SYSTEM UNLOCKED",
+        "details": "User tharun confirmed identity via Email",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T10:27:33.751271",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 31, Correct was 39",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T10:27:33.688654",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 31",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T10:25:24.061846",
+        "action": "File Removed",
+        "details": "User tharun removed 'Nijamaa_Kalaa_-_Raag.Fm.mp3' from vault",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T10:25:05.332487",
+        "action": "SSD Import (ALLOW)",
+        "details": "User tharun imported 1 files. Trust: 88%",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T06:08:10.845629",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T06:08:10.819722",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 33",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T06:02:33.335202",
+        "action": "SYSTEM LOCKDOWN",
+        "details": "Initiated by user tharun (Denied Activity)",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T06:01:52.380160",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 22, Correct was 40",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T06:01:52.296057",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 22",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T05:29:03.316976",
+        "action": "File Removed",
+        "details": "User tharun removed 'Ayyo_Paapam-SenSongsMp3.Com.mp3' from vault",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-13T05:28:45.820913",
+        "action": "SSD Import (ALLOW)",
+        "details": "User tharun imported 1 files. Trust: 87%",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-12T21:31:49.369343",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 62, Correct was 67",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-12T21:31:49.296925",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 62",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-12T21:28:04.013041",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-12T21:27:38.271227",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-12T21:20:28.106599",
+        "action": "SSD Import (ALLOW)",
+        "details": "User tharun imported 1 files. Trust: 87%",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-10T13:27:06.883426",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-10T13:12:04.219197",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-10T13:12:03.995312",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 43",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-10T13:11:10.275712",
+        "action": "SYSTEM UNLOCKED",
+        "details": "User tharun confirmed identity via Email",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-10T13:09:58.087843",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 84, Correct was 87",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-10T13:09:58.034993",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 84",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-09T21:03:34.340281",
+        "action": "Recovery Email Set",
+        "details": "Recovery email added/updated for tharun",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-09T21:03:04.213701",
+        "action": "Recovery Email Removed",
+        "details": "Recovery email removed for tharun",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-09T20:58:54.671691",
+        "action": "SYSTEM UNLOCKED",
+        "details": "User tharun confirmed identity via Email",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-09T20:57:28.209625",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 27, Correct was 43",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-09T20:57:26.973410",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 27",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-09T20:52:47.741454",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-09T14:48:54.777523",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-09T14:48:54.746032",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 82",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-07T18:54:58.143949",
+        "action": "User Access",
+        "details": "Admin tharun accessed user tharuni (UID: 1234567890) dashboard",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-07T18:11:58.565285",
+        "action": "Recovery Email Set",
+        "details": "Recovery email added/updated for tharun",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-03-07T13:01:07.528554",
+        "action": "profile_picture_updated",
+        "details": "Avatar updated for tharunSubAccount1",
+        "user": "tharunSubAccount1"
+    },
+    {
+        "timestamp": "2026-03-06T17:46:32.947555",
+        "action": "profile_picture_updated",
+        "details": "Avatar updated for tharunSubAccount1",
+        "user": "tharunSubAccount1"
+    },
+    {
+        "timestamp": "2026-03-03T20:37:37.794936",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 50.0) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-03-03T20:36:50.141302",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 50.0) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-03-03T20:35:56.702502",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 50.0) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-03-03T20:34:02.258627",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 50.0) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-03-03T20:33:10.007199",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 50.0) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-02-19T06:55:28.902112",
+        "action": "OTP ZEN",
+        "details": "User kvenkatatharun555@gmail.com selected 69",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-02-19T06:55:20.609757",
+        "action": "OTP ZEN",
+        "details": "User kvenkatatharun555@gmail.com selected 11",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-02-19T06:54:53.579993",
+        "action": "OTP ZEN",
+        "details": "User kvenkatatharun555@gmail.com selected 69",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-02-19T06:54:38.168427",
+        "action": "OTP ZEN",
+        "details": "User kvenkatatharun555@gmail.com selected 94",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-02-16T15:17:05.421451",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 0.0) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-02-01T17:17:34.748769",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 0.0) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-02-01T00:13:26.261006",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 48.8) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-02-01T00:10:14.570688",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 73.2) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-01-31T23:58:07.631071",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 48.6) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    },
+    {
+        "timestamp": "2026-01-31T23:57:00.999972",
+        "action": "\u26a0\ufe0f SUSPICIOUS ACTIVITY",
+        "details": "Biometric Mismatch (Score: 74.0) for user kvenkatatharun555@gmail.com",
+        "user": "kvenkatatharun555@gmail.com"
+    }
+]
