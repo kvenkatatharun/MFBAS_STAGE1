@@ -1,6 +1,14 @@
 {
     "tharun": [
         {
+            "timestamp": "2026-12-10T05:30:46.720627",
+            "method": "Biometric/Password",
+            "ip": "127.0.0.1",
+            "location": "",
+            "coordinates": "13.4184354, 79.115421",
+            "status": "PRECISION-GPS"
+        },
+        {
             "timestamp": "2026-12-06T10:21:46.559085",
             "method": "Biometric/Password",
             "ip": "127.0.0.1",

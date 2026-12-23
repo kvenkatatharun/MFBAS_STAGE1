@@ -1,5 +1,77 @@
 [
     {
+        "timestamp": "2026-12-12T21:46:11.604762",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-12T21:46:11.475218",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 48",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:29:59.462899",
+        "action": "SYSTEM UNLOCKED",
+        "details": "User tharun confirmed identity via Email",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:29:20.589074",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 39, Correct was 45",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:29:20.554400",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 39",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:27:48.362125",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:27:48.335337",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 62",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:24:49.471521",
+        "action": "SYSTEM UNLOCKED",
+        "details": "User tharun confirmed identity via Email",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:24:03.834411",
+        "action": "\u26a0\ufe0f SECURITY ALERT",
+        "details": "OTP ZEN FAILED for tharun. Selected 97, Correct was 64",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:24:03.805080",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 97",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:22:34.406223",
+        "action": "User Login",
+        "details": "User tharun logged in via OTP ZEN",
+        "user": "tharun"
+    },
+    {
+        "timestamp": "2026-12-10T23:22:34.352492",
+        "action": "OTP ZEN",
+        "details": "User tharun selected 16",
+        "user": "tharun"
+    },
+    {
         "timestamp": "2026-12-06T10:20:17.352446",
         "action": "User Deleted",
         "details": "Admin tharun deleted user with UID 1234567890",
